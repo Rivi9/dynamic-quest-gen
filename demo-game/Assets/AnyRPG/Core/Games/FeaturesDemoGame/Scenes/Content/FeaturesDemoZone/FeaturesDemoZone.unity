@@ -38,7 +38,7 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 902534736}
-  m_IndirectSpecularColor: {r: 0.5236767, g: 0.551598, b: 0.59986633, a: 1}
+  m_IndirectSpecularColor: {r: 0.52372867, g: 0.55159694, b: 0.5999223, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -14882,6 +14882,7 @@ MonoBehaviour:
   currentLocation: FeaturesDemoZone
   currentQuestStage: Patrol the Contested Vale
   narrativePollingInterval: 60
+  minimumSecondsBetweenRequests: 10
 --- !u!114 &472096892
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15047,6 +15048,24 @@ MonoBehaviour:
   anxietyQuestResource: Dialog Introduction
   boredomQuestResource: Kill Things
   apathyQuestResource: Visit Zone
+  anxietyExplorerQuestResource: Visit Zone
+  anxietySocializerQuestResource: Dialog Introduction
+  anxietyAchieverQuestResource: Kill Things
+  anxietyDisruptorQuestResource: Kill Things
+  anxietyFreeSpiritQuestResource: Use Interactable
+  anxietyPhilanthropistQuestResource: Dialog Introduction
+  boredomExplorerQuestResource: Visit Zone
+  boredomSocializerQuestResource: Dialog Objective
+  boredomAchieverQuestResource: Kill Things
+  boredomDisruptorQuestResource: Kill Things
+  boredomFreeSpiritQuestResource: Use Interactable
+  boredomPhilanthropistQuestResource: Dialog Introduction
+  apathyExplorerQuestResource: Visit Zone
+  apathySocializerQuestResource: Dialog Objective
+  apathyAchieverQuestResource: Kill Things
+  apathyDisruptorQuestResource: Kill Things
+  apathyFreeSpiritQuestResource: Use Interactable
+  apathyPhilanthropistQuestResource: Dialog Introduction
 --- !u!114 &472096897
 MonoBehaviour:
   m_ObjectHideFlags: 0

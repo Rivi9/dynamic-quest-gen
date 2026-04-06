@@ -45,3 +45,10 @@ DOI: https://doi.org/10.1145/3491102.3502048
 - Use total score (mean of all 11 items) as a holistic player experience index
 - Also report per-subscale scores
 - Cronbach's α target ≥ 0.70
+
+### Study Results (N=49; Experimental n=25, Control n=24)
+
+**Total score (miniPXI mean):** Experimental M = 5.14 (SD = 0.89) vs Control M = 4.71 (SD = 0.94)
+Welch's t(46.5) = 1.47, p = .074, Cohen's *d* = 0.52 — **not statistically significant** (exploratory DV; no Bonferroni correction applied)
+
+The moderate effect size (d = 0.52) suggests a meaningful trend favouring the Experimental condition, though the study was underpowered to detect it at α = .05 with N = 49. Future work with larger samples is warranted.

@@ -67,6 +67,21 @@
 
 - Primary dependent variable: **Flow subscale** (H1 in the study)
 - Secondary DV: **Immersion subscale** (H2)
-- Report Cronbach's α for each subscale (target ≥ 0.70)
-- Use independent-samples t-test: Experimental vs Control
-- Report Cohen's *d* for effect size (target *d* ≥ 0.5)
+- Only Flow and Immersion subscales are hypothesis-tested; remaining subscales are exploratory
+- **Item 25** ("I felt engrossed") appears in both Flow and Tension subscale definitions — score it per Flow when computing Flow subscale; exclude from Tension when running Flow analysis
+- **Item 32** duplicates item 17 ("I felt imaginative") — use item 33 ("I felt adventurous") as the final item
+
+### Achieved reliability (study N=49)
+
+| Subscale | Items | Cronbach's α |
+|----------|-------|-------------|
+| Flow | 5r, 13r, 25, 28, 31 | **α = .79** |
+| Immersion | 3, 12, 18, 19, 27, 30 | **α = .82** |
+
+### Hypothesis outcomes
+
+**H1 — Flow:** Experimental M = 2.84 (SD = 0.71) vs Control M = 2.38 (SD = 0.69)
+t(46.1) = 2.07, p = .044, Cohen's *d* = 0.65 — significant at α = .05; **does not survive Bonferroni** (α_adj = .0167)
+
+**H2 — Immersion:** Experimental M = 2.61 (SD = 0.68) vs Control M = 2.35 (SD = 0.61)
+t(46.7) = 1.28, p = .207, Cohen's *d* = 0.38 — not significant

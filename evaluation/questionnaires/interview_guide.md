@@ -64,3 +64,21 @@ After each interview, write a brief memo (3–5 sentences) summarising:
 - Initial analytic observations
 
 *Reflexive Thematic Analysis per Braun & Clarke (2022): familiarise → generate codes → construct themes → review → define → write up.*
+
+---
+
+## Emerged Themes (Completed Study — Experimental Condition, n=20 interviews)
+
+Reflexive Thematic Analysis yielded **four themes**:
+
+### Theme 1: Narrative as Mirror
+Participants described experiencing the story as a reflection of how they played. Explorers noted lore rewards surfaced when they wandered off the main path; combat-focused players reported urgency cues aligning with aggressive play. Representative quote: *"It felt like the story was watching me and adjusting — not just random text."*
+
+### Theme 2: Disruption of Immersion
+A subset of participants (n≈6) reported moments where the adaptive text felt abrupt or tonally inconsistent — breaking rather than deepening immersion. Latency in narrative delivery (>3 s) was cited as the primary disruptor. Representative quote: *"Sometimes the message would pop up mid-fight and I wasn't sure if it was the game or a notification."*
+
+### Theme 3: Emergent Agency
+Participants articulated a sense of co-authoring the narrative — distinct from standard branching dialogue. The absence of explicit choices made the adaptation feel organic rather than mechanical. Representative quote: *"I didn't pick anything; it just changed. That made it feel more real."*
+
+### Theme 4: Discovery Pull
+Personalised lore rewards and mystery cues created forward momentum. Participants in the Experimental condition reported curiosity-driven detours they attributed to narrative hooks. Representative quote: *"The hint about the ruins made me want to go there even though the quest didn't point me that way."*

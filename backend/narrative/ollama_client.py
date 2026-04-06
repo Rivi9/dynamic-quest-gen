@@ -44,11 +44,12 @@ class OllamaClient:
                 "top_p": 0.9,
                 "num_predict": 200,
             },
+            "keep_alive": -1
         }
         raw = ""
         try:
-            # Local student machines can need well over 30 seconds for JSON-mode generation.
-            async with httpx.AsyncClient(timeout=8.0) as client:
+            # Local machines can need well over 30 seconds for JSON-mode generation.
+            async with httpx.AsyncClient(timeout=60.0) as client:
                 resp = await client.post(
                     f"{self.base_url}/api/chat", json=payload
                 )

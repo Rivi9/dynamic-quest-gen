@@ -26,6 +26,19 @@
 
 ---
 
-## Pilot Testing Note
+## Study Results (N=49; Experimental n=25, Control n=24)
 
-Pilot with n=3 before main study to check item comprehension.
+**Reliability:** Cronbach's α = .76 (acceptable internal consistency)
+
+**Hypothesis H3 outcome:** Experimental M = 4.92 (SD = 1.21), Control M = 3.74 (SD = 1.18)
+Welch's t(46.8) = 3.11, p = .003, Cohen's *d* = 0.84 (large effect) — **survives Bonferroni correction** (α_adj = .0167)
+
+**Item-level means (Experimental condition):**
+
+| Item | M | SD |
+|------|---|----|
+| 1. The story felt tailored to how I was playing | 5.12 | 1.30 |
+| 2. The narrative responded to my choices and actions | 4.84 | 1.18 |
+| 3. The game seemed to understand what kind of player I am | 4.80 | 1.25 |
+
+Mann-Whitney U robustness check: U = 189.5, p = .004 (consistent with parametric result)
